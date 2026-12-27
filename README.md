@@ -64,23 +64,140 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-RawQuotes is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+RawQuotes provides a customer feedback analysis platform for small teams, offering free starter access and paid plans starting at $29 per month. It aggregates survey answers, app reviews, support emails, and imported files into actionable insights, grouping quotes into problem, praise, or neutral categories. The service includes AI‑generated insight summaries, customizable dashboards, and integrations via MCP, Zapier, n8n, and Make, with data hosted on OVH servers in Germany and AI processing in the US under EU standard contractual clauses.
 
-**Areas:** Company
+**Areas:** Company · Feedback · SaaS · Analytics · CustomerInsights
 
 ## RawQuotes on APIs.io
 
 Everything profiled for RawQuotes is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rawquotes-io/](https://apis.io/providers/rawquotes-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [RawQuotes Insights API](https://apis.io/apis/rawquotes-io/rawquotes-io-insights-api/) — The Insights API from RawQuotes, for insights.
+- [RawQuotes Plan API](https://apis.io/apis/rawquotes-io/rawquotes-io-plan-api/) — The Plan API from RawQuotes, for plan.
+- [RawQuotes Projects API](https://apis.io/apis/rawquotes-io/rawquotes-io-projects-api/) — The Projects API from RawQuotes, for projects.
+- [RawQuotes Responses API](https://apis.io/apis/rawquotes-io/rawquotes-io-responses-api/) — The Responses API from RawQuotes, for responses.
+- [RawQuotes Sources API](https://apis.io/apis/rawquotes-io/rawquotes-io-sources-api/) — The Sources API from RawQuotes, for sources.
+- [RawQuotes Surveys API](https://apis.io/apis/rawquotes-io/rawquotes-io-surveys-api/) — The Surveys API from RawQuotes, for surveys.
+- [RawQuotes Tracked Insights API](https://apis.io/apis/rawquotes-io/rawquotes-io-tracked-insights-api/) — The Tracked Insights API from RawQuotes, for tracked insights.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [RawQuotes Agentic Access](https://apis.io/agentic-access/rawquotes-io/rawquotes-io-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateInsightShareLinkRequest](https://apis.io/schemas/rawquotes-io/rawquotes-io-create-insight-share-link-request/)
+- [InsightsSnapshotResponse](https://apis.io/schemas/rawquotes-io/rawquotes-io-insights-snapshot-response/)
+- [SourceImportResponse](https://apis.io/schemas/rawquotes-io/rawquotes-io-source-import-response/)
+- [SourceItemsResponse](https://apis.io/schemas/rawquotes-io/rawquotes-io-source-items-response/)
+- [SourceResponse](https://apis.io/schemas/rawquotes-io/rawquotes-io-source-response/)
+- [SurveyResponse](https://apis.io/schemas/rawquotes-io/rawquotes-io-survey-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Rawquotes Io Context](https://apis.io/jsonld/rawquotes-io/rawquotes-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RawQuotes API Rules](https://apis.io/rules/rawquotes-io/rawquotes-io-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [RawQuotes Authentication](https://apis.io/security/rawquotes-io/rawquotes-io-authentication/)
+- [RawQuotes Domain Security](https://apis.io/security/rawquotes-io/rawquotes-io-domain-security/)
+- [RawQuotes Vulnerability Disclosure](https://apis.io/security/rawquotes-io/rawquotes-io-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [RawQuotes Plans Pricing](https://apis.io/plans/rawquotes-io/rawquotes-io-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://rawquotes.io/)
+- [Documentation](https://docs.rawquotes.io/)
+- [API reference](https://docs.rawquotes.io/api-reference)
+- [Pricing](https://rawquotes.io/pricing)
+- [Support](https://rawquotes.io/faq)
+- [Blog](https://rawquotes.io/blog)
+- [Security](https://rawquotes.io/security)
+- [Terms of service](https://rawquotes.io/terms)
+- [Privacy policy](https://rawquotes.io/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/rawquotes-io/](https://apis.io/providers/rawquotes-io/).
+**Kin Score 4.5** — minimal · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 33.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 14.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rawquotes-io/](https://apis.io/providers/rawquotes-io/).
 
 ## How this profile is made
 
